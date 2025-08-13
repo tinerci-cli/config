@@ -44,12 +44,12 @@ export NPM_CONFIG_USERCONFIG=$XDG_CONFIG_HOME/npm/npmrc
 export FZF_DEFAULT_COMMAND="fd -H . $HOME"
 export GTK_OVERLAY_SCROLLING=0 #gtk disable scrollbar disappearing
 export BAT_THEME="gruvbox-dark"
-export QT_QPA_PLATFORMTHEME="qt5ct"
+# export QT_QPA_PLATFORMTHEME="qt5ct"
 
 
 #default apps
 export EDITOR="nvim"
 export VISUAL="$EDITOR"
-export PAGER="bat --color always --style plain"
-export MANPAGER="sh -c 'sed -e s/.\\\\x08//g | bat -l man -p'"
+export PAGER="batcat --color always --style plain"
+export MANPAGER="sh -c 'sed -e s/.\\\\x08//g | batcat -l man -p'"
 export BROWSER="firefox"

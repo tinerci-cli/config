@@ -2,12 +2,11 @@
 alias \
 	      c="clear -x" \
 	      rmr="rm -Ivr" \
-	      ll="exa -labgiShH --time-style long-iso" \
-	      la="exa -a" \
-	      ls="exa" \
+	      ll="ls -lAbgiShH --color=auto" \
+	      la="ls -A" \
+	      ls="ls --color=auto" \
 	      mkd="mkdir -pv" \
 	      cp="cp -ivr" \
-	      ls="exa --group-directories-first" \
 	      rm="rm -Iv" \
 	      mv="mv -iv" \
 	      ifconfig='ifconfig && echo "        public IP: $(curl -s ifconfig.me/ip)"' \
@@ -52,7 +51,7 @@ alias \
 	      a="sudo apt" \
 	      aUU="sudo apt-get update && sudo apt-get upgrade" \
 	      aI="sudo apt-get install" \
-	      aS="apt-search" \
+	      aS="apt search" \
 	      aR="sudo apt-get remove" \
 	      aP="sudo apt-get purge" \
 	      xC="xclip -selection CLIPBOARD" \
