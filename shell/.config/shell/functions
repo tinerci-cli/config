@@ -33,7 +33,8 @@ fuzzyman () {
 
 fuzzyhist () {
 	# TODO: without zsh sppecific shit
-	 print -z "$(fzf-tmux < $HISTFILE)"
+	 # print -z "$(fzf-tmux < $HISTFILE)"
+	 print -z "$(fzf-tmux --tac < $HISTFILE)"
 }
 
 #copypath with fuzzy

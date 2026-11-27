@@ -34,13 +34,13 @@ RPROMPT='%B%F$GITSTATUS_PROMPT'
 [ -f "${XDG_CONFIG_HOME:-$HOME/.config}/shell/envvars" ] && source "${XDG_CONFIG_HOME:-$HOME/.config}/shell/envvars"
 
 # cd using fzy
-bindkey -s '^f' 'fuzzycdhome\n'
-bindkey -s '^r' 'fuzzycdroot\n'
-bindkey -s '^p' 'fuzzycppath\n'
-bindkey -s '^u' 'fuzzyed\n'
-bindkey -s '^o' 'fuzzyman\n'
-bindkey -s '^h' 'fuzzyhist\n'
-bindkey -s '^a' 'tmuxinator\n'
+bindkey -M viins -s '^f' 'fuzzycdhome\n'
+bindkey -M viins -s '^r' 'fuzzycdroot\n'
+bindkey -M viins -s '^p' 'fuzzycppath\n'
+bindkey -M viins -s '^u' 'fuzzyed\n'
+bindkey -M viins -s '^o' 'fuzzyman\n'
+bindkey -M viins -s '^h' 'fuzzyhist\n'
+bindkey -M viins -s '^a' 'tmuxinator\n'
 
 # Edit line in $EDITOR with ctrl-e:
 autoload edit-command-line
